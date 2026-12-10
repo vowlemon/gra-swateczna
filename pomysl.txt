@@ -1,7 +1,7 @@
 dostajesz listy i sprawdzasz czy dziecko było grzeczne czy nie
 
 klasy:
-- dziecko: przechowyje średnią i zachowanie dziecka, imie
-- gracz
+- dziecko: przechowyje średnią i zachowanie dziecka, imie (Leonard)
+- gracz (Jan)
 
 listy w stałej
