@@ -8,7 +8,6 @@ PREZENTY = ["Rower", "Książkę", "Telefon", "16GB RAM DDR6", "Laptop", "Klawia
 class Dziecko:
 
     def __init__(self):
-        # self.imie = IMIONA[random.randint(0, len(IMIONA)-1)]
         self.imie = random.choice(IMIONA)
 
         self.prezent = random.choice(PREZENTY)
@@ -44,11 +43,3 @@ class Dziecko:
     def __repr__(self):
         return f"Dziecko({self.imie}, {self.prezent}, {self.zachowanie})"
 
-
-dzieci = []
-d1 = Dziecko()
-dzieci.append(d1)
-
-print(dzieci)
-
-print(d1.zachowanie, d1.grzeczny)
