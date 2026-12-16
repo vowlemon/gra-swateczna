@@ -4,8 +4,15 @@ class Gracz:
         self.niegrzeczne = []
 
     def ocen(self, dziecko):
-        pass
-
+        while True:
+            wybor = input("Grzeczne czy niegrzeczne? (g/n): ")
+            if wybor == "g":
+                self.grzeczne.append(list_dziecka.nadawca)
+                break
+            elif wybor == "n":
+                self.niegrzeczne.append(list_dziecka.nadawca)
+                break
+            print("Wpisz 'g' albo 'n'.")
 
     def _pokaz(self, tytul, dzieci):
         print(f"\n{tytul}:")
