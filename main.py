@@ -1,3 +1,7 @@
+from dziecko import Dziecko
+from letter import List
+from gracz import Gracz
+
 gracz = Gracz()
 while True:
     print("----MENU----")
@@ -20,6 +24,3 @@ while True:
 
     elif wybor == 3:
         gracz.pokaz_niegrzeczne()
-
-
-
