@@ -3,14 +3,15 @@ import random
 IMIONA = ["Adam", "Dawid", "Szymon", "Ania", "Tomek", "Tosia", "Julia", "Paweł", "Gabryś", "Paulina"]
 DOBRE_ZACHOWANIA = ["Ustępowanie miejsca starszym w autobusie", "Mówienie 'dzień dobry', 'proszę' i 'dziękuję'", "Pomoc sąsiadowi w wniesieniu ciężkich zakupów", "Uważne słuchanie innych bez przerywania", "Segregowanie śmieci", "Przytrzymanie drzwi osobie idącej tuż za nami"]
 ZLE_ZACHOWANIA = ["Przerywanie innym w trakcie rozmowy", "Głośne rozmowy telefoniczne w miejscu publicznym", "Śmiecenie na ulicy lub w lesie", "Używanie wulgaryzmów wobec innych", "Zaczepianie i popychanie innych"]
-PREZENTY = ["Rower", "Książka", "Telefon", "16GB DDR6 RAM", "Laptop", "Klawiatura", "Płyta CD"]
-
+PREZENTY = ["Rower", "Książkę", "Telefon", "16GB RAM DDR6", "Laptop", "Klawiaturę", "Płytę CD", "Grę Komputerową"]
 
 class Dziecko:
 
-    def __init__(self, imie, prezent):
-        self.imie = imie
-        self.prezent = prezent
+    def __init__(self):
+        # self.imie = IMIONA[random.randint(0, len(IMIONA)-1)]
+        self.imie = random.choice(IMIONA)
+
+        self.prezent = random.choice(PREZENTY)
 
         self.zachowanie = []
 
@@ -35,16 +36,19 @@ class Dziecko:
             self.zachowanie.append(wybrane)
         random.shuffle(self.zachowanie)
 
+        if ilosc_dobrych > ilosc_zlych:
+            self.grzeczny = True
+        else:
+            self.grzeczny = False
 
-class List:
-
-    def __init__(self):
-        pass
-
-
-d1 = Dziecko("Tomek", PREZENTY[random.randint(0, len(PREZENTY)-1)])
-print(d1.zachowanie)
-print(d1.prezent)
+    def __repr__(self):
+        return f"Dziecko({self.imie}, {self.prezent}, {self.zachowanie})"
 
 
-        
+dzieci = []
+d1 = Dziecko()
+dzieci.append(d1)
+
+print(dzieci)
+
+print(d1.zachowanie, d1.grzeczny)
