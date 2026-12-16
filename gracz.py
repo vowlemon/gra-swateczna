@@ -7,12 +7,16 @@ class Gracz:
         pass
 
 
-    def pokaz_listy(self):
-        print("Grzeczne:")
-        for d in self.grzeczne:
+    def _pokaz(self, tytul, dzieci):
+        print(f"\n{tytul}:")
+        if not dzieci:
+            print("  (pusto)")
+        for d in dzieci:
             print(f"  - {d.imie} ({d.prezent})")
 
-        print("Niegrzeczne:")
-        for d in self.niegrzeczne:
-            print(f"  - {d.imie} ({d.prezent})")
+    def pokaz_grzeczne(self):
+        self._pokaz("Grzeczne", self.grzeczne)
+
+    def pokaz_niegrzeczne(self):
+        self._pokaz("Niegrzeczne", self.niegrzeczne)
 
