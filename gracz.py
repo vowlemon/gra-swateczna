@@ -3,7 +3,7 @@ class Gracz:
         self.grzeczne = []
         self.niegrzeczne = []
 
-    def ocen(self, dziecko):
+    def ocen(self, list_dziecka):
         while True:
             wybor = input("Grzeczne czy niegrzeczne? (g/n): ")
             if wybor == "g":
