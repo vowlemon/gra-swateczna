@@ -18,7 +18,7 @@ class Dziecko:
         ilosc_zlych = 0
         while ilosc_dobrych+ilosc_zlych <= 3:
             ilosc_dobrych = random.randint(0, 4)
-            ilosc_zlych = random.randint(0, 4)
+            ilosc_zlych = random.randint(0, 3)
 
         kopia_zachowan = DOBRE_ZACHOWANIA.copy()
         for i in range(ilosc_dobrych):
