@@ -8,7 +8,8 @@ while True:
     print("Oceń dziecko - 1")
     print("Grzeczne dzieci - 2")
     print("Niegrzeczne dzieci - 3")
-    wybor = int(input("-"))
+    print("Wyjdź - 4")
+    wybor = int(input("- "))
 
     if wybor == 1:
         kid = Dziecko()
@@ -24,3 +25,6 @@ while True:
 
     elif wybor == 3:
         gracz.pokaz_niegrzeczne()
+
+    elif wybor == 4:
+        break
